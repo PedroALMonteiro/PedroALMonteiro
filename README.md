@@ -1,4 +1,4 @@
-# Pedro de Almeida Monteiro
+# Pedro de Almeida Monteiro 👨🏻‍💻
 
 Estudante de Ciência da Computação na CESAR School, em Recife, a caminho do segundo período. Gosto de entender como as coisas funcionam por dentro e de usar isso para resolver problemas reais.
 
@@ -11,9 +11,9 @@ Busco projetos práticos que me ajudem a construir uma base sólida e estou aber
 - **Tecnologia acessível:** usar tecnologia para dar mais autonomia a pessoas com deficiência visual.
 - **Código organizado:** otimizar e organizar melhor o que escrevo.
 
-## Projetos em destaque
+## Projetos em destaque 📚
 
-### Cofre Seguro
+### Cofre Seguro 🎯
 
 Gerenciador de credenciais em Python, feito em grupo. Nasceu no terminal e ganha agora uma interface com Flet. Atuei no back-end.
 
@@ -27,7 +27,7 @@ Gerenciador de credenciais em Python, feito em grupo. Nasceu no terminal e ganha
 **Tecnologias:** Python, Flet, Groq  
 [Ver repositório](https://github.com/PedroALMonteiro/Projeto-CofreSeguro-Gerenciador-de-Credenciais)
 
-### ReciMap
+### ReciMap 🗺️
 
 Mapa tátil 3D do Marco Zero, no Recife, para turistas com deficiência visual. Combina relevo, Braille e audiodescrição acionada por botões, e conta a história e a arquitetura de três prédios, entre eles a Caixa Cultural. Projeto em grupo da disciplina Projeto 1, em desenvolvimento.
 
@@ -41,11 +41,11 @@ Site feito com HTML, CSS e JavaScript puros, com tags semânticas, layout em Fle
 
 [Ver site](https://pedromonteiro-tau.vercel.app)
 
-### Jogo narrativo no-code
+### Jogo narrativo no-code 👾
 
 Jogo curto, feito em dupla, sobre uma gata que já morreu e não sabe disso. A história foi planejada desde o início, mesmo com a proposta de ser breve.
 
-## Tecnologias
+## Tecnologias 
 
 - **Linguagens:** Python, JavaScript, C (Arduino), HTML, CSS
 - **Ferramentas:** Git e GitHub, VS Code, Markdown
@@ -57,9 +57,9 @@ Jogo curto, feito em dupla, sobre uma gata que já morreu e não sabe disso. A h
 - Gestão Ágil de Projetos com Scrum e Kanban
 - Palestras: RecN'Play e CESAR School
 
-## Fora do código
+## Fora do código 🥋📚🎮⚽️
 
-Treino jiu-jitsu, futebol e leitura. 
+Treino jiu-jitsu, futebol, jogos e leitura. 
 
 ## Contato
 

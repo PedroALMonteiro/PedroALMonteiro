@@ -1,68 +1,80 @@
 # Pedro de Almeida Monteiro 👨🏻‍💻
 
-Estudante de Ciência da Computação na CESAR School, em Recife, a caminho do segundo período. Gosto de entender como as coisas funcionam por dentro e de usar isso para resolver problemas reais.
+Computer Science student at CESAR School in Recife, Brazil, heading into my second semester. I like understanding how things work under the hood and using that to solve real problems.
 
-Busco projetos práticos que me ajudem a construir uma base sólida e estou aberto a oportunidades de estágio.
+I'm looking for hands-on projects that help me build a solid foundation, and I'm open to internship opportunities.
 
-## Interesses profissionais
+## Professional interests 💡
 
-- **Back-end e lógica:** transformar regras de um projeto em código que funciona.
-- **Segurança digital:** força de senhas, criptografia e proteção de dados sensíveis.
-- **Tecnologia acessível:** usar tecnologia para dar mais autonomia a pessoas com deficiência visual.
-- **Código organizado:** otimizar e organizar melhor o que escrevo.
+- **Back-end and logic:** turning a project's rules into working code.
+- **Digital security:** password strength, encryption, and protection of sensitive data.
+- **Accessible technology:** using technology to give people with visual impairments more autonomy.
+- **Clean code:** optimizing and organizing the code I write.
 
-## Projetos em destaque 📚
+## Featured projects 📚
 
-### Cofre Seguro 🎯
+### Cofre Seguro (Secure Vault) 🎯
 
-Gerenciador de credenciais em Python, feito em grupo. Nasceu no terminal e ganha agora uma interface com Flet. Atuei no back-end.
+Credential manager built in Python as a group project. It started in the terminal and is now getting a graphical interface with Flet. I worked on the back-end.
 
-- Credenciais organizadas por categoria, cada uma com força mínima de senha
-- Análise de senhas fracas, comuns e repetidas, com resumo de segurança
-- Criptografia das senhas implementada do zero, sem bibliotecas, com operações em bits
-- Confirmação da senha da conta antes de exibir uma credencial
-- Registro de ações com data e horário
-- Assistente de IA (Groq) que gera senhas fortes e responde a dúvidas sem expor dados confidenciais
+- Credentials organized by category, each with a minimum password strength
+- Detection of weak, common, and repeated passwords, with a security summary
+- Password encryption implemented from scratch, without libraries, using bitwise operations
+- Account password confirmation before revealing a credential
+- Action log with date and time
+- AI assistant (Groq) that generates strong passwords and answers questions without exposing confidential data
 
-**Tecnologias:** Python, Flet, Groq  
-[Ver repositório](https://github.com/PedroALMonteiro/Projeto-CofreSeguro-Gerenciador-de-Credenciais)
+**Technologies:** Python, Flet, Groq  
+[View repository](https://github.com/PedroALMonteiro/Projeto-CofreSeguro-Gerenciador-de-Credenciais)
 
 ### ReciMap 🗺️
 
-Mapa tátil 3D do Marco Zero, no Recife, para turistas com deficiência visual. Combina relevo, Braille e audiodescrição acionada por botões, e conta a história e a arquitetura de três prédios, entre eles a Caixa Cultural. Projeto em grupo da disciplina Projeto 1, em desenvolvimento.
+3D tactile map of Marco Zero, in Recife, for tourists with visual impairments. It combines relief, Braille, and button-activated audio description, and tells the history and architecture of three buildings, including Caixa Cultural. Group project for the Project 1 course, currently in development.
 
+**Technologies:** Arduino, Braille, audio description  
+[Project website](https://sites.google.com/cesar.school/grupo-5-2026-2/home) (in Portuguese)
 
-**Tecnologias:** Arduino, Braille, audiodescrição  
-[Site do projeto](https://sites.google.com/cesar.school/grupo-5-2026-2/home)
+### Personal portfolio 🌐
 
-### Portfólio pessoal
+Website built with plain HTML, CSS, and JavaScript, with semantic tags, a Flexbox and Grid layout, and attention to accessibility. It brings together my projects, studies, and a bit about who I am outside of code.
 
-Site feito com HTML, CSS e JavaScript puros, com tags semânticas, layout em Flexbox e Grid e atenção à acessibilidade. Reúne meus projetos, estudos e um pouco de quem sou fora do código.
+[View site](https://pedroalmonteiro.vercel.app) (in Portuguese)
 
-[Ver site](https://pedromonteiro-tau.vercel.app)
+### No-code narrative game 👾
 
-### Jogo narrativo no-code 👾
+A short game made in a pair, about a cat who has already died and doesn't know it. The story was planned from the start, even though the game was meant to be brief.
 
-Jogo curto, feito em dupla, sobre uma gata que já morreu e não sabe disso. A história foi planejada desde o início, mesmo com a proposta de ser breve.
+## Technologies 🛠️
 
-## Tecnologias 
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" alt="Python" title="Python" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/c/c-original.svg" alt="C" title="C" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="Git" title="Git" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="44" height="44"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/markdown/markdown-original.svg" alt="Markdown" title="Markdown" width="44" height="44"/>
+</p>
 
-- **Linguagens:** Python, JavaScript, C (Arduino), HTML, CSS
-- **Ferramentas:** Git e GitHub, VS Code, Markdown
-- **Métodos:** Scrum e Kanban
+- **Languages:** Python, JavaScript, C (Arduino), HTML, CSS
+- **Tools:** Git and GitHub, VS Code, Markdown
+- **Methods:** Scrum and Kanban
 
-## Certificados e eventos
+## Certificates and events 🎓
 
 - JavaScript Essentials 1 (Cisco)
-- Gestão Ágil de Projetos com Scrum e Kanban
-- Palestras: RecN'Play e CESAR School
+- Agile Project Management with Scrum and Kanban (*Gestão Ágil de Projetos com Scrum e Kanban*)
+- Talks: RecN'Play and CESAR School
 
-## Fora do código 🥋📚🎮⚽️
+## Outside of code 🥋📚🎮⚽️
 
-Treino jiu-jitsu, futebol, jogos e leitura. 
+I train jiu-jitsu and enjoy football (soccer), games, and reading.
 
-## Contato
+## Contact 📫
 
-- Portfólio: [pedroalmonteiro.vercel.app](https://pedroalmonteiro.vercel.app)
+- Portfolio: [pedroalmonteiro.vercel.app](https://pedroalmonteiro.vercel.app) (in Portuguese)
 - LinkedIn: [pedro-monteiro-85697943b](https://www.linkedin.com/in/pedro-monteiro-85697943b)
-- E-mail: p.almeida.monteiro07@gmail.com
+- Email: p.almeida.monteiro07@gmail.com

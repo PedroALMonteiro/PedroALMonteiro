@@ -63,11 +63,10 @@ A short game made in a pair, about a cat who has already died and doesn't know i
 - **Tools:** Git and GitHub, VS Code, Markdown
 - **Methods:** Scrum and Kanban
 
-## Certificates and events 🎓
+## Certificates 🎓
 
 - JavaScript Essentials 1 (Cisco)
 - Agile Project Management with Scrum and Kanban (*Gestão Ágil de Projetos com Scrum e Kanban*)
-- Talks: RecN'Play and CESAR School
 
 ## Outside of code 🥋📚🎮⚽️
 
@@ -75,6 +74,6 @@ I train jiu-jitsu and enjoy football (soccer), games, and reading.
 
 ## Contact 📫
 
-- Portfolio: [pedroalmonteiro07.vercel.app](https://pedroalmonteiro07.vercel.app) (in Portuguese)
+- Portfolio: [pedroalmonteiro.vercel.app](https://pedroalmonteiro.vercel.app) (in Portuguese)
 - LinkedIn: [pedro-monteiro-85697943b](https://www.linkedin.com/in/pedro-monteiro-85697943b)
 - Email: pedroalmonteiro07@gmail.com

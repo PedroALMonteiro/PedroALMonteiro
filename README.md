@@ -75,6 +75,6 @@ I train jiu-jitsu and enjoy football (soccer), games, and reading.
 
 ## Contact 📫
 
-- Portfolio: [pedroalmonteiro07.vercel.app](https://pedroalmonteiro.vercel.app) (in Portuguese)
+- Portfolio: [pedroalmonteiro07.vercel.app](https://pedroalmonteiro07.vercel.app) (in Portuguese)
 - LinkedIn: [pedro-monteiro-85697943b](https://www.linkedin.com/in/pedro-monteiro-85697943b)
 - Email: pedroalmonteiro07@gmail.com
